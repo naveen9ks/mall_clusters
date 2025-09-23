@@ -1,6 +1,6 @@
-**Customer Segmentation (Clustering) ML Project
-Project Objective
-**
+**Customer Segmentation (Clustering) ML Project**
+**Project Objective**
+
 A machine learning project that uses unsupervised learning to partition a customer base into distinct groups (“segments”) based on similarities in behavior, demographics, purchase history, or other features. These segments can then be used for targeted marketing, personalized offers, retention strategies etc.
 
 **Motivation / Business Use-case**
